@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Cinzel:wght@600&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, white, blue);
+    font-size: 50px;
+}
+
+.container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.title {
+    font-size: 4rem;
+    color: #00f5d4;
+    text-shadow: 0 0 15px #6a00f4;
+    margin-bottom: 30px;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.image-row img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #6a00f4;
+    transition: transform 0.3s ease;
+}
+
+.image-row img:hover {
+    transform: scale(1.05);
+}
+
+.image-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-item p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: white;
+    font-family: 'Cinzel', serif;
+}
+
+.small-text {
+    font-size: 10px;
+}
+
+.float-box {
+    width: 200px;
+    height: 120px;
+    background: lightblue;
+    float: left;
+    margin: 10px;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.flex-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-item {
+    background: #ffb347;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.grid-item {
+    background: #77dd77;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+}
+
+.gradient-box {
+    width: 250px;
+    height: 150px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border-radius: 10px;
+}
+
+.transition-btn {
+    padding: 12px 20px;
+    background: #ff6961;
+    color: white;
+    border-radius: 6px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.transition-btn:hover {
+    background: #ff3b30;
+    transform: scale(1.05);
+}
+
+.transform-box {
+    width: 150px;
+    height: 150px;
+    background: #fdfd96;
+    transition: transform 0.4s ease;
+}
+
+.transform-box:hover {
+    transform: rotateY(25deg) rotateX(15deg) scale(1.1);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.animated-box {
+    width: 120px;
+    height: 120px;
+    background: #84b6f4;
+    animation: pulse 2s infinite ease-in-out;
+}
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+    60% { opacity: 1; }
+    70% { opacity: 0.3; }
+    80% { opacity: 1; }
+}
+
+.title {
+    animation: flicker 1.5s infinite;
+}
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(3deg); }
+    75% { transform: rotate(-3deg); }
+}
+
+.bottom-left {
+    animation: wiggle 0.6s infinite ease-in-out;
+}
+body {
+    background: #0a0a0a;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text-align: center;
+    padding-top: 40px;
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.title {
+    font-size: 3.5rem;
+    letter-spacing: 4px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff, 0 0 30px #007a88;
+    animation: glowPulse 3s infinite ease-in-out;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.image-item {
+    text-align: center;
+    cursor: pointer;
+    animation: float 4s ease-in-out infinite;
+}
+
+.image-item img {
+    width: 200px;
+    height: 200px;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.3);
+}
+
+.image-item:hover img {
+    transform: scale(1.15) rotate(2deg);
+    box-shadow: 0 0 25px #00eaff, 0 0 50px #00eaff;
+}
+
+.image-item p {
+    margin-top: 12px;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #00eaff;
+    transition: color 0.3s ease;
+}
+
+.image-item:hover p {
+    color: white;
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glowPulse {
+    0%, 100% { text-shadow: 0 0 15px #00eaff, 0 0 30px #007a88; }
+    50% { text-shadow: 0 0 25px #00eaff, 0 0 60px #00eaff; }
+}
+
+
+
